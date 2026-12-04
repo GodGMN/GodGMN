@@ -6,6 +6,15 @@ Backend developer by trade. Builder by compulsion. Sometimes the thing I want al
 
 I run an 8-server homelab, build my own peripherals and fly FPV drones. Most of what's here started as something I needed myself.
 
+### `> now`
+
+- **[Tintero](https://github.com/GodGMN/tintero)**: my own inference server for Inkling-2-Mini on AMD (HIP) and NVIDIA (CUDA), Linux and native Windows. FP8/FP4 KV cache, vision, tool calls and runtime abliteration. 24 GB cards hold the whole model; 12 GB cards get tiered offloading. [`source`](https://github.com/GodGMN/tintero)
+
+### `> hugging face`
+
+- **[Inkling-2-Mini-Cyber-GGUF](https://huggingface.co/sergiogmn/Inkling-2-Mini-Cyber-GGUF)**: my cybersecurity fine-tune of Inkling-2-Mini, quantized for llama.cpp, LM Studio and Ollama from 16 GB to 48 GB+ of VRAM. Over 100,000 downloads.
+- **[Inkling-2-Mini-Cyber-LoRA](https://huggingface.co/sergiogmn/Inkling-2-Mini-Cyber-LoRA)**: the LoRA adapter behind it, if you'd rather merge it yourself.
+
 ### `> tools`
 
 - **[Ghostdrop](https://ghostdrop.gimeno.dev)**: simple, temporary, self-hosted file sharing with expiring links, one-time downloads and passwords. A spiritual successor to Jirafeau. [`source`](https://github.com/GodGMN/ghostdrop)
@@ -26,4 +35,4 @@ I run an 8-server homelab, build my own peripherals and fly FPV drones. Most of 
 
 ### `> elsewhere`
 
-[gimeno.dev](https://gimeno.dev) · [projects](https://gimeno.dev/en/projects/) · [tokenmaxxing](https://gimeno.dev/en/tokenmaxxing/) · [x.com/sergiogmn](https://x.com/sergiogmn)
+[gimeno.dev](https://gimeno.dev) · [projects](https://gimeno.dev/en/projects/) · [tokenmaxxing](https://gimeno.dev/en/tokenmaxxing/) · [huggingface.co/sergiogmn](https://huggingface.co/sergiogmn) · [x.com/sergiogmn](https://x.com/sergiogmn)
