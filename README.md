@@ -8,7 +8,7 @@ I run an 8-server homelab, build my own peripherals and fly FPV drones. Most of 
 
 ### `> now`
 
-- **[Tintero](https://github.com/GodGMN/tintero)**: my own inference server for Inkling-2-Mini on AMD (HIP) and NVIDIA (CUDA), Linux and native Windows. FP8/FP4 KV cache, vision, tool calls and runtime abliteration. 24 GB cards hold the whole model; 12 GB cards get tiered offloading. [`source`](https://github.com/GodGMN/tintero)
+- **[Tintero](https://github.com/GodGMN/tintero)**: my own local inference server for open-weight LLMs (Inkling-2-Mini, experimental Qwen4). AMD (HIP) and NVIDIA (CUDA) on Linux and native Windows, Apple Silicon (Metal) on macOS. FP8/FP4 KV cache, vision, tool calls and runtime abliteration. 24 GB cards hold the whole model; 12 GB cards get tiered offloading. [`source`](https://github.com/GodGMN/tintero)
 
 ### `> hugging face`
 
@@ -35,4 +35,8 @@ I run an 8-server homelab, build my own peripherals and fly FPV drones. Most of 
 
 ### `> elsewhere`
 
-[gimeno.dev](https://gimeno.dev) · [projects](https://gimeno.dev/en/projects/) · [tokenmaxxing](https://gimeno.dev/en/tokenmaxxing/) · [huggingface.co/sergiogmn](https://huggingface.co/sergiogmn) · [x.com/sergiogmn](https://x.com/sergiogmn)
+[gimeno.dev](https://gimeno.dev) · [projects](https://gimeno.dev/en/projects/) · [tokenmaxxing](https://gimeno.dev/en/tokenmaxxing/) · [huggingface.co/sergiogmn](https://huggingface.co/sergiogmn) · [x.com/SergioGMN](https://x.com/SergioGMN) · [youtube.com/@SergioGMN](https://www.youtube.com/@SergioGMN)
+
+### `> contact`
+
+Want to talk about a project, a bug or a weird idea? Write to [sergio@gimeno.dev](mailto:sergio@gimeno.dev).
