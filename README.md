@@ -4,7 +4,7 @@
 
 Backend developer by trade. Builder by compulsion. Sometimes the thing I want already exists. That rarely stops me.
 
-I run an 8-server homelab, build my own peripherals and fly FPV drones. Most of what's here started as something I needed myself.
+I run an 8-server homelab, run LLMs locally, build my own peripherals and fly FPV drones. Most of what's here started as something I needed myself.
 
 ### `> now`
 
