@@ -12,8 +12,8 @@ I run an 8-server homelab, run LLMs locally, build my own peripherals and fly FP
 
 ### `> hugging face`
 
-- **[Qwen4-35B-A3B-Cyber](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF)**: Qwen4 35B for cybersecurity work without refusals. GGUF, FP8, MLX and a 74 MB LoRA. Over 650,000 downloads.
-- **[Inkling-2-Mini-Cyber-GGUF](https://huggingface.co/sergiogmn/Inkling-2-Mini-Cyber-GGUF)**: my cybersecurity fine-tune of Inkling-2-Mini, quantized for llama.cpp, LM Studio and Ollama from 16 GB to 48 GB+ of VRAM. Over 500,000 downloads.
+- **[Qwen4-35B-A3B-Cyber](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF)**: Qwen4 35B for cybersecurity work without refusals. GGUF, FP8, MLX and a 74 MB LoRA. [![downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fsergiogmn%2FQwen4-35B-A3B-Cyber-GGUF%3Fexpand%3DdownloadsAllTime&query=%24.downloadsAllTime&label=downloads&color=33ff33&labelColor=0b100b&style=flat-square&logo=huggingface&logoColor=white)](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF)
+- **[Inkling-2-Mini-Cyber-GGUF](https://huggingface.co/sergiogmn/Inkling-2-Mini-Cyber-GGUF)**: my cybersecurity fine-tune of Inkling-2-Mini, quantized for llama.cpp, LM Studio and Ollama from 16 GB to 48 GB+ of VRAM. [![downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fsergiogmn%2FInkling-2-Mini-Cyber-GGUF%3Fexpand%3DdownloadsAllTime&query=%24.downloadsAllTime&label=downloads&color=33ff33&labelColor=0b100b&style=flat-square&logo=huggingface&logoColor=white)](https://huggingface.co/sergiogmn/Inkling-2-Mini-Cyber-GGUF)
 - **[Inkling-2-Mini-Cyber-LoRA](https://huggingface.co/sergiogmn/Inkling-2-Mini-Cyber-LoRA)**: the LoRA adapter behind it, if you'd rather merge it yourself.
 
 ### `> tools`
