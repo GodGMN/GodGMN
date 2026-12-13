@@ -12,7 +12,8 @@ I run an 8-server homelab, run LLMs locally, build my own peripherals and fly FP
 
 ### `> hugging face`
 
-- **[Inkling-2-Mini-Cyber-GGUF](https://huggingface.co/sergiogmn/Inkling-2-Mini-Cyber-GGUF)**: my cybersecurity fine-tune of Inkling-2-Mini, quantized for llama.cpp, LM Studio and Ollama from 16 GB to 48 GB+ of VRAM. Over 100,000 downloads.
+- **[Qwen4-35B-A3B-Cyber](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF)**: Qwen4 35B for cybersecurity work without refusals. GGUF, FP8, MLX and a 74 MB LoRA. Over 650,000 downloads.
+- **[Inkling-2-Mini-Cyber-GGUF](https://huggingface.co/sergiogmn/Inkling-2-Mini-Cyber-GGUF)**: my cybersecurity fine-tune of Inkling-2-Mini, quantized for llama.cpp, LM Studio and Ollama from 16 GB to 48 GB+ of VRAM. Over 500,000 downloads.
 - **[Inkling-2-Mini-Cyber-LoRA](https://huggingface.co/sergiogmn/Inkling-2-Mini-Cyber-LoRA)**: the LoRA adapter behind it, if you'd rather merge it yourself.
 
 ### `> tools`
@@ -20,7 +21,8 @@ I run an 8-server homelab, run LLMs locally, build my own peripherals and fly FP
 - **[Ghostdrop](https://ghostdrop.gimeno.dev)**: simple, temporary, self-hosted file sharing with expiring links, one-time downloads and passwords. A spiritual successor to Jirafeau. [`source`](https://github.com/GodGMN/ghostdrop)
 - **[Booksy CLI](https://booksy.gimeno.dev)**: an unofficial Booksy client for the terminal. Find free slots, watch for cancellations and book without opening the app. [`source`](https://github.com/GodGMN/booksy-cli)
 - **[mdshare](https://md.gimeno.dev)**: a minimal, CRT-themed Markdown paste service. [`source`](https://github.com/GodGMN/mdshare)
-- **[ghostmail-cli](https://github.com/GodGMN/ghostmail-cli)**: an email CLI for AI agents that sends, reads and replies with threading.
+- **[colab-grab](https://github.com/GodGMN/colab-grab)**: waits for a free Google Colab GPU from the terminal, retrying the official CLI until one is assigned.
+- **[Arch Rice](https://arch.perrocarril.com)**: our Hyprland + Quickshell Arch desktop, with a guide to set it up yourself. [`source`](https://github.com/GodGMN/arch-rice-dotfiles)
 
 ### `> experiments`
 
