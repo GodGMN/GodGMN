@@ -22,7 +22,7 @@ I run an 8-server homelab, run LLMs locally, build my own peripherals and fly FP
 - **[Booksy CLI](https://booksy.gimeno.dev)**: an unofficial Booksy client for the terminal. Find free slots, watch for cancellations and book without opening the app. [`source`](https://github.com/GodGMN/booksy-cli)
 - **[mdshare](https://md.gimeno.dev)**: a minimal, CRT-themed Markdown paste service. [`source`](https://github.com/GodGMN/mdshare)
 - **[colab-grab](https://github.com/GodGMN/colab-grab)**: waits for a free Google Colab GPU from the terminal, retrying the official CLI until one is assigned.
-- **[Arch Rice](https://arch.perrocarril.com)**: our Hyprland + Quickshell Arch desktop, with a guide to set it up yourself. [`source`](https://github.com/GodGMN/arch-rice-dotfiles)
+- **[Arch Rice](https://arch.gimeno.dev)**: our Hyprland + Quickshell Arch desktop, with a guide to set it up yourself. [`source`](https://github.com/GodGMN/arch-rice-dotfiles)
 
 ### `> experiments`
 
