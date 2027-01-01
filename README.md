@@ -9,6 +9,7 @@ I run an 8-server homelab, run LLMs locally, build my own peripherals and fly FP
 ### `> now`
 
 - **[Tintero](https://github.com/GodGMN/tintero)**: my own local inference server for open-weight LLMs (Inkling-2-Mini, experimental Qwen4). AMD (HIP) and NVIDIA (CUDA) on Linux and native Windows, Apple Silicon (Metal) on macOS. FP8/FP4 KV cache, vision, tool calls and runtime abliteration. 24 GB cards hold the whole model; 12 GB cards get tiered offloading. [`source`](https://github.com/GodGMN/tintero)
+- **[Juan](https://github.com/GodGMN/juan)** is a Spanish horse who answers in one token. Ask him a question in English or Spanish and he'll say **SI**, **NO** or **?**. I wrote the inference engine in Blood. [`models`](https://huggingface.co/collections/sergiogmn/juan-6b355a460928e785e233bdf4)
 
 ### `> hugging face`
 
